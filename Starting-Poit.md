@@ -1,4 +1,4 @@
-<html><head></head><body><h1>Developer Guide — AWS Cloud Club Website</h1><p>A practical guide for developers on what to edit, what not to touch, and how the project is structured.</p><hr><h2>🚀 Getting Started</h2><pre><code class="language-bash">npm install       # install dependencies (run once)
+<html><head></head><body><h1>Home/h1><p>A practical guide for developers on what to edit, what not to touch, and how the project is structured.</p><hr><h2>🚀 Getting Started</h2><pre><code class="language-bash">npm install       # install dependencies (run once)
 npm run dev       # start local dev server at http://localhost:3000
 npm run build     # build for production
 npm run lint      # check code quality
